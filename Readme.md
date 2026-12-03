@@ -45,7 +45,7 @@
 ### 🛠️ Languages & Technologies
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,javascript,typescript,react,nextjs,nodejs,express,mongodb,postgres,mysql,redis,java,python,docker,linux,git,jquery&perline=9" alt="Technical Skills"/>
+  <img src="https://skillicons.dev/icons?i=html,css,jquery,javascript,typescript,react,nodejs,express,mongodb,nextjs,java,python,postgres,mysql,git,redis,linux,docker,aws&perline=9" alt="Technical Skills"/>
 </p>
 
 ### 🧰 Tools & Platforms
