@@ -1,4 +1,4 @@
-<h2 align="center"> Hi 👋, I'm Kirtan Nahar </h2>
+<h2 align="center"> Hi 👋, I'm <a href="https://orcid.org/0009-0003-0871-7049"> Kirtan Nahar</a>  </h2>
 
 <h3 align="center">Java & MERN Full Stack Developer | Backend Engineering | AI & LLM Engineering</h3>
 
@@ -102,4 +102,8 @@
 
 <p align="center">
   💻 <b>Building. Learning. Improving. Repeating.</b> 🚀
+  <p> <img align="right" alt="Coding" width="100" src="https://media.tenor.com/rOE4aekrInAAAAAi/cat-sniff.gif"/> </p>
 </p>
+
+
+
