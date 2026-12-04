@@ -1,10 +1,10 @@
 
-<h2 align="center">
+<!-- <h2 align="center">
   <img src="https://github.com/notkirtann/notkirtann/blob/main/greetings.gif" width="55%" alt="Greetings"/>
-</h2>
+</h2> -->
 
 <h2 align="center">
-  <a href="https://orcid.org/0009-0003-0871-7049">Kirtan Nahar</a>
+  Hi👋, I'm <a href="https://orcid.org/0009-0003-0871-7049">Kirtan Nahar</a>
 </h2>
 
 <h3 align="center">
