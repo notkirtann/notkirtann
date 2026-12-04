@@ -5,6 +5,10 @@
 
 <h2 align="center">
   <a href="https://orcid.org/0009-0003-0871-7049">Kirtan Nahar</a>
+  <p align="right">
+  <img alt="Coding Cat" width="100" src="https://media.tenor.com/rOE4aekrInAAAAAi/cat-sniff.gif"/>
+</p>
+
 </h2>
 
 <h3 align="center">
@@ -15,10 +19,6 @@
   <img src="https://komarev.com/ghpvc/?username=notkirtann&label=PROFILE%20VIEWS&color=0e75b6&style=for-the-badge" alt="Profile Views"/>
   &nbsp;
   <img src="https://img.shields.io/badge/Open%20to-Learning%20%26%20Building-success?style=for-the-badge" alt="Learning and Building"/>
-</p>
-
-<p align="right">
-  <img alt="Coding Cat" width="100" src="https://media.tenor.com/rOE4aekrInAAAAAi/cat-sniff.gif"/>
 </p>
 
 ---
