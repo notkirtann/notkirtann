@@ -55,7 +55,14 @@
   <a href="https://instagram.com/notkirtann">
     <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" height="35" alt="Instagram"/>
   </a>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://orcid.org/0009-0003-0871-7049">
+    <img src="https://orcid.org/assets/vectors/orcid.logo.icon.svg"
+       height="35"
+       alt="ORCID"/>
+  </a>
 </p>
+
 
 <p align="center">
   <a href="https://kirtan-nahar.vercel.app/">
