@@ -1,4 +1,4 @@
-# Hi 👋, I'm Kirtan Nahar
+<h2 align="center"> Hi 👋, I'm Kirtan Nahar </h2>
 
 <h3 align="center">Java & MERN Full Stack Developer | Backend Engineering | AI & LLM Engineering</h3>
 
