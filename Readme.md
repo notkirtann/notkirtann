@@ -4,6 +4,7 @@
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=notkirtann&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
+  <p> <img align="right" alt="Coding" width="100" src="https://media.tenor.com/rOE4aekrInAAAAAi/cat-sniff.gif"/> </p>
 </p>
 
 ---
@@ -38,7 +39,6 @@
   <a href="https://instagram.com/notkirtann">
     <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" height="30" alt="Instagram"/>
   </a>
-  <p> <img align="right" alt="Coding" width="100" src="https://media.tenor.com/rOE4aekrInAAAAAi/cat-sniff.gif"/> </p>
 </p>
 
 
