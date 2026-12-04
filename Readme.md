@@ -5,10 +5,6 @@
 
 <h2 align="center">
   <a href="https://orcid.org/0009-0003-0871-7049">Kirtan Nahar</a>
-  <p align="right">
-  <img alt="Coding Cat" width="100" src="https://media.tenor.com/rOE4aekrInAAAAAi/cat-sniff.gif"/>
-</p>
-
 </h2>
 
 <h3 align="center">
@@ -19,6 +15,10 @@
   <img src="https://komarev.com/ghpvc/?username=notkirtann&label=PROFILE%20VIEWS&color=0e75b6&style=for-the-badge" alt="Profile Views"/>
   &nbsp;
   <img src="https://img.shields.io/badge/Open%20to-Learning%20%26%20Building-success?style=for-the-badge" alt="Learning and Building"/>
+</p>
+
+<p align="right">
+  <img alt="Coding Cat" width="100" src="https://media.tenor.com/rOE4aekrInAAAAAi/cat-sniff.gif"/>
 </p>
 
 ---
@@ -130,12 +130,9 @@
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=notkirtann&show_icons=true&theme=radical&hide_border=true" alt="GitHub Stats"/>
-  <img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=notkirtann&theme=radical&hide_border=true" alt="GitHub Streak"/>
-</p>
-
-<p align="center">
-  <img width="50%" src="https://github-readme-stats.vercel.app/api/top-langs?username=notkirtann&layout=compact&theme=radical&hide_border=true" alt="Top Languages"/>
+  <img width="33%" src="https://github-readme-stats.vercel.app/api?username=notkirtann&show_icons=true&theme=radical&hide_border=true" alt="GitHub Stats"/>
+  <img width="33%" src="https://github-readme-streak-stats.herokuapp.com/?user=notkirtann&theme=radical&hide_border=true" alt="GitHub Streak"/>
+  <img width="30%" src="https://github-readme-stats.vercel.app/api/top-langs?username=notkirtann&layout=compact&theme=radical&hide_border=true" alt="Top Languages"/>
 </p>
 
 ---
