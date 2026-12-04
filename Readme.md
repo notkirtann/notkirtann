@@ -38,7 +38,9 @@
   <a href="https://instagram.com/notkirtann">
     <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" height="30" alt="Instagram"/>
   </a>
+  <p> <img align="right" alt="Coding" width="100" src="https://media.tenor.com/rOE4aekrInAAAAAi/cat-sniff.gif"/> </p>
 </p>
+
 
 ---
 
@@ -102,7 +104,6 @@
 
 <p align="center">
   💻 <b>Building. Learning. Improving. Repeating.</b> 🚀
-  <p> <img align="right" alt="Coding" width="100" src="https://media.tenor.com/rOE4aekrInAAAAAi/cat-sniff.gif"/> </p>
 </p>
 
 
