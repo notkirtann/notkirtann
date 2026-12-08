@@ -36,6 +36,7 @@
 - 💬 Ask me about **JavaScript, React, Next.js, Node.js, MongoDB, Docker, Redis, SQL, and Backend Development**.
 - 📫 Portfolio: [kirtan-nahar.vercel.app](https://kirtan-nahar.vercel.app/)
 - 🔗 Linktree: [linktr.ee/notkirtann](https://linktr.ee/notkirtann)
+- 🎖️ Orcid: [orcid.org/notkirtann](https://orcid.org/0009-0003-0871-7049)
 
 ⚡ **Fun fact:** Chess ♟️ + Football ⚽
 
